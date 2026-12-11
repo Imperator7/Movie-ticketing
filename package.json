@@ -40,14 +40,14 @@
     "node": ">=24"
   },
   "devDependencies": {
-    "@commitlint/cli": "^21.2.4",
+    "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.2.4",
-    "@redocly/cli": "^2.71.2",
+    "@redocly/cli": "^2.88.0",
     "eslint": "^9.39.5",
     "husky": "^9.1.7",
-    "lint-staged": "^17.6.0",
-    "prettier": "^3.9.10",
-    "turbo": "^2.11.10"
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
+    "turbo": "^2.11.14"
   },
   "packageManager": "npm@11.6.2",
   "type": "module"

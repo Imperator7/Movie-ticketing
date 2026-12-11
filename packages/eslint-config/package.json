@@ -10,13 +10,13 @@
   },
   "dependencies": {
     "@eslint/js": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.2.0",
     "globals": "^14.0.0",
-    "typescript-eslint": "^8.72.1"
+    "typescript-eslint": "^8.75.0"
   },
   "peerDependencies": {
     "eslint": ">=9",
-    "eslint-config-next": "*"
+    "eslint-config-next": "^16.5.1"
   },
   "peerDependenciesMeta": {
     "eslint-config-next": {
